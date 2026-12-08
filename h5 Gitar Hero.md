@@ -14,7 +14,7 @@ Git Directory (.git-hakemisto)
 
 Lähteet: 1.3 Getting Started - What is Git? https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 
-- Gitin "snapshot"-ajattelutapa selittää hyvin, miksi Gitissä voi turvallisesti kokeilla erilaisia muutoksia ja palata myöhemmin aiempiin versioihin.
+Huomio: Gitin "snapshot"-ajattelutapa selittää hyvin, miksi Gitissä voi turvallisesti kokeilla erilaisia muutoksia ja palata myöhemmin aiempiin versioihin.
 
 ## git add --all
 
